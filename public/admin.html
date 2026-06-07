@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>POS Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="logo">⚙️ Admin</div>
+      <nav>
+        <a href="#" class="active" data-tab="products">📦 Products</a>
+        <a href="#" data-tab="categories">🗂️ Categories</a>
+        <a href="#" data-tab="inventory">📊 Inventory</a>
+        <a href="#" data-tab="sales">🧾 Sales History</a>
+        <a href="#" data-tab="customers">👥 Customers</a>
+        <a href="#" data-tab="users">👤 Users</a>
+        <a href="#" data-tab="settings">🔧 Settings</a>
+        <a href="/" style="margin-top:20px;border-top:1px solid #2f3744;padding-top:20px;">← Back to POS</a>
+        <a href="/reports">📊 Reports</a>
+      </nav>
+    </aside>
+    <main class="admin-content" id="content"></main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

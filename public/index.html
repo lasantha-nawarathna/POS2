@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>POS System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="main-area">
+      <div class="topbar">
+        <h1>
+          <span class="store-icon">🏪</span>
+          <span id="store-name">My POS Store</span>
+        </h1>
+        <div class="search-box">
+          <input type="text" id="search" placeholder="Search product or scan barcode..." autocomplete="off">
+        </div>
+        <button class="icon-btn" id="btn-reports" title="Reports">📊</button>
+        <button class="icon-btn" id="btn-admin" title="Admin">⚙️</button>
+        <button class="icon-btn success" id="btn-refresh" title="Refresh">🔄</button>
+      </div>
+
+      <div class="categories" id="categories">
+        <button class="category-btn active" data-category="all">🛒 All</button>
+      </div>
+
+      <div class="products" id="products">
+        <div class="empty-state" style="grid-column: 1/-1;">
+          <div class="icon">⏳</div>
+          <p>Loading products...</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>🛍️ Cart</h2>
+        <span class="count" id="cart-count">0</span>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <div class="cart-empty">
+          <div class="icon">🛒</div>
+          <p>Cart is empty</p>
+          <p style="font-size: 13px; margin-top: 8px;">Tap a product to add</p>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="summary-row" id="discount-row" style="display:none;">
+          <span>Discount</span>
+          <span id="discount" style="color:#e74c3c;">-$0.00</span>
+        </div>
+        <div class="summary-row" id="tax-row">
+          <span>Tax (<span id="tax-rate">0</span>%)</span>
+          <span id="tax">$0.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>TOTAL</span>
+          <span id="total">$0.00</span>
+        </div>
+        <div class="btn-grid" style="margin-top:12px;">
+          <button class="btn btn-secondary" id="btn-discount">🏷️ Discount</button>
+          <button class="btn btn-danger" id="btn-clear">🗑️ Clear</button>
+        </div>
+        <button class="btn btn-success" id="btn-checkout" disabled style="margin-top:10px;">
+          💳 Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

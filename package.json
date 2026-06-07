@@ -1,0 +1,17 @@
+{
+  "name": "pos-system",
+  "version": "1.0.0",
+  "description": "Complete Point of Sale system with Node.js, SQLite, and touch-friendly UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node db/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

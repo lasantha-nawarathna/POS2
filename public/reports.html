@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POS Reports</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="logo">📊 Reports</div>
+      <nav>
+        <a href="#" class="active" data-tab="dashboard">📈 Dashboard</a>
+        <a href="#" data-tab="sales">💰 Sales Report</a>
+        <a href="#" data-tab="inventory">📦 Inventory</a>
+        <a href="/" style="margin-top:20px;border-top:1px solid #2f3744;padding-top:20px;">← Back to POS</a>
+        <a href="/admin">⚙️ Admin</a>
+      </nav>
+    </aside>
+    <main class="admin-content" id="content"></main>
+  </div>
+  <div id="toast-root"></div>
+  <script src="/js/reports.js"></script>
+</body>
+</html>
